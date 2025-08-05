@@ -1,0 +1,6 @@
+{
+  "name": "Fault Detection and Diagnosis (Power Systems)",
+  "description": "An interactive application that uses AI to monitor, diagnose faults, and provide recommendations for power systems based on real-time data.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
